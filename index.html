@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ALTIUM BUSINESS SERVICE — Soluciones empresariales B2B integrales: seguridad privada, logística, catering industrial, importación y exportación. Apodaca, Nuevo León, México.">
+  <meta name="keywords" content="servicios empresariales, B2B, seguridad privada, logística, catering industrial, importación, exportación, Nuevo León, Monterrey, gestor independiente">
+  <meta name="author" content="Gustavo Marroquín">
+  <meta property="og:title" content="ALTIUM BUSINESS SERVICE | Gustavo Marroquín">
+  <meta property="og:description" content="Soluciones corporativas integrales para empresas. Un solo punto de contacto para seguridad, logística, catering, eventos e importación/exportación.">
+  <meta property="og:type" content="website">
+  <title>ALTIUM BUSINESS SERVICE | Gustavo Marroquín</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --green: #1D9E75;
+      --green-dark: #0F6E56;
+      --green-light: #E1F5EE;
+      --green-mid: #9FE1CB;
+      --blue-li: #0A66C2;
+      --blue-li-dark: #004182;
+      --wa: #25D366;
+      --wa-dark: #1da851;
+      --text: #1a1a1a;
+      --text-muted: #6b7280;
+      --text-light: #9ca3af;
+      --bg: #ffffff;
+      --bg-secondary: #f8f9fa;
+      --border: #e5e7eb;
+      --border-strong: #d1d5db;
+      --radius: 12px;
+      --radius-sm: 8px;
+      --radius-pill: 20px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+
+    a { text-decoration: none; }
+
+    /* ── NAVBAR ── */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255,255,255,0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 0.5px solid var(--border);
+      padding: 0 2rem;
+    }
+    .nav-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 1rem;
+    }
+    .nav-brand { display: flex; flex-direction: column; }
+    .nav-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--text);
+    }
+    .nav-logo span { color: var(--green); }
+    .nav-tagline {
+      font-size: 9px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-top: 1px;
+    }
+    .nav-links { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+    .nav-btn {
+      padding: 8px 18px;
+      border-radius: var(--radius-sm);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 500;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      border: none;
+      transition: background 0.2s, transform 0.1s;
+    }
+    .nav-btn:active { transform: scale(0.98); }
+    .nav-btn.outline {
+      background: transparent;
+      border: 0.5px solid var(--border-strong);
+      color: var(--text);
+    }
+    .nav-btn.outline:hover { background: var(--bg-secondary); }
+    .nav-btn.solid { background: var(--green); color: #fff; }
+    .nav-btn.solid:hover { background: var(--green-dark); }
+    .nav-btn.li { background: var(--blue-li); color: #fff; }
+    .nav-btn.li:hover { background: var(--blue-li-dark); }
+    .nav-btn.wa { background: var(--wa); color: #fff; }
+    .nav-btn.wa:hover { background: var(--wa-dark); }
+
+    /* ── HERO ── */
+    .hero {
+      background: linear-gradient(160deg, #f0fdf8 0%, #ffffff 60%);
+      padding: 5rem 2rem 4rem;
+      text-align: center;
+      border-bottom: 0.5px solid var(--border);
+    }
+    .hero-inner { max-width: 750px; margin: 0 auto; }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 6px 18px;
+      border-radius: var(--radius-pill);
+      background: #fff;
+      border: 0.5px solid var(--border-strong);
+      color: var(--text-muted);
+      margin-bottom: 2rem;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    }
+    .dot {
+      width: 7px; height: 7px;
+      border-radius: 50%;
+      background: var(--green);
+      display: inline-block;
+    }
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.4rem, 6vw, 4.2rem);
+      font-weight: 700;
+      line-height: 1.08;
+      margin-bottom: 1.4rem;
+      letter-spacing: 0.01em;
+    }
+    .hero h1 .green { color: var(--green); }
+    .hero h1 .muted { color: var(--text-muted); font-weight: 400; }
+    .hero-sub {
+      font-size: 1.08rem;
+      color: var(--text-muted);
+      max-width: 600px;
+      margin: 0 auto 2.5rem;
+      line-height: 1.8;
+    }
+    .cta-row {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 3rem;
+    }
+    .btn {
+      padding: 14px 32px;
+      border-radius: var(--radius-sm);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      border: none;
+      transition: background 0.2s, transform 0.1s;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn.primary { background: var(--green); color: #fff; }
+    .btn.primary:hover { background: var(--green-dark); }
+    .btn.wa { background: var(--wa); color: #fff; }
+    .btn.wa:hover { background: var(--wa-dark); }
+    .btn.li { background: var(--blue-li); color: #fff; }
+    .btn.li:hover { background: var(--blue-li-dark); }
+
+    /* ── STATS ── */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      max-width: 640px;
+      margin: 0 auto;
+    }
+    .stat {
+      background: #fff;
+      border: 0.5px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.2rem;
+      text-align: center;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+    }
+    .stat-n {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--green);
+      line-height: 1;
+    }
+    .stat-l {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 5px;
+      line-height: 1.4;
+    }
+
+    /* ── LAYOUT WRAPPER ── */
+    .page { max-width: 1100px; margin: 0 auto; padding: 0 2rem; }
+
+    /* ── SECTION ── */
+    .section { padding: 4rem 0; border-bottom: 0.5px solid var(--border); }
+    .sec-label {
+      font-size: 10px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--green);
+      font-weight: 500;
+      margin-bottom: 0.4rem;
+    }
+    .sec-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 0.4rem;
+    }
+    .sec-sub {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 2rem;
+    }
+
+    /* ── SERVICES ── */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+    .svc-card {
+      background: #fff;
+      border: 0.5px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.4rem;
+      cursor: pointer;
+      transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+    }
+    .svc-card:hover {
+      border-color: var(--green);
+      box-shadow: 0 4px 16px rgba(29,158,117,0.1);
+    }
+    .svc-card.active {
+      border: 1.5px solid var(--green);
+      background: #f0fdf8;
+      box-shadow: 0 4px 16px rgba(29,158,117,0.12);
+    }
+    .svc-icon { font-size: 22px; margin-bottom: 10px; }
+    .svc-name { font-size: 0.92rem; font-weight: 500; margin-bottom: 6px; }
+    .svc-desc {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+      display: none;
+      margin-top: 6px;
+    }
+    .svc-card.active .svc-desc { display: block; }
+    .svc-tag {
+      font-size: 10px;
+      padding: 3px 10px;
+      border-radius: var(--radius-pill);
+      background: var(--green-light);
+      color: var(--green-dark);
+      margin-top: 10px;
+      display: inline-block;
+      font-weight: 500;
+    }
+    .hint {
+      font-size: 12px;
+      color: var(--text-light);
+      margin-top: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    /* ── PILLS ── */
+    .pills { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 1.2rem; }
+    .pill {
+      font-size: 11px;
+      padding: 5px 13px;
+      border-radius: var(--radius-pill);
+      background: var(--bg-secondary);
+      border: 0.5px solid var(--border);
+      color: var(--text-muted);
+    }
+
+    /* ── WHY ── */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .why-card { border-left: 2px solid var(--green); padding-left: 1rem; }
+    .why-t { font-size: 0.95rem; font-weight: 500; margin-bottom: 5px; }
+    .why-d { font-size: 0.82rem; color: var(--text-muted); line-height: 1.65; }
+
+    /* ── PROCESS ── */
+    .process {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+    }
+    .step {
+      background: var(--bg-secondary);
+      border-radius: var(--radius);
+      padding: 1.4rem;
+      border: 0.5px solid var(--border);
+    }
+    .step-n {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--green-mid);
+      line-height: 1;
+    }
+    .step-t { font-size: 0.92rem; font-weight: 500; margin: 10px 0 5px; }
+    .step-d { font-size: 0.82rem; color: var(--text-muted); line-height: 1.6; }
+
+    /* ── CONTACT ── */
+    .contact-section { background: var(--bg-secondary); }
+    .form-card {
+      background: #fff;
+      border: 0.5px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2.5rem;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    .form-group { display: flex; flex-direction: column; gap: 6px; }
+    .form-group label {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      border-radius: var(--radius-sm);
+      border: 0.5px solid var(--border-strong);
+      padding: 11px 14px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.9rem;
+      color: var(--text);
+      background: #fff;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      outline: none;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--green);
+      box-shadow: 0 0 0 3px rgba(29,158,117,0.1);
+    }
+    .form-group textarea { resize: vertical; min-height: 90px; }
+    .form-full { grid-column: 1 / -1; }
+    .btn-submit {
+      width: 100%;
+      padding: 15px;
+      background: var(--green);
+      color: #fff;
+      border: none;
+      border-radius: var(--radius-sm);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 1rem;
+      font-weight: 500;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: background 0.2s, transform 0.1s;
+      margin-top: 4px;
+    }
+    .btn-submit:hover { background: var(--green-dark); }
+    .btn-submit:active { transform: scale(0.99); }
+
+    /* ── CONTACT BAR ── */
+    .contact-bar {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 2rem;
+    }
+    .c-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      background: #fff;
+      padding: 9px 18px;
+      border-radius: var(--radius-pill);
+      border: 0.5px solid var(--border);
+      text-decoration: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .c-item:hover {
+      border-color: var(--green);
+      box-shadow: 0 2px 8px rgba(29,158,117,0.1);
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      text-align: center;
+      padding: 2.5rem 2rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      border-top: 0.5px solid var(--border);
+      background: var(--bg-secondary);
+    }
+    footer strong { color: var(--text); font-weight: 500; }
+    footer a { color: var(--green); }
+    footer a:hover { text-decoration: underline; }
+    .footer-divider { margin: 0 8px; opacity: 0.4; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px) {
+      .nav-inner { height: auto; padding: 0.8rem 0; flex-direction: column; align-items: flex-start; gap: 0.8rem; }
+      .navbar { padding: 0 1.2rem; }
+      .hero { padding: 3.5rem 1.2rem 3rem; }
+      .stats { grid-template-columns: repeat(2, 1fr); }
+      .page { padding: 0 1.2rem; }
+      .cta-row { flex-direction: column; align-items: center; }
+      .btn { width: 100%; justify-content: center; }
+    }
+    @media (max-width: 520px) {
+      .form-grid { grid-template-columns: 1fr; }
+      .form-card { padding: 1.5rem; }
+      .nav-links { gap: 6px; }
+      .nav-btn { padding: 7px 12px; font-size: 0.78rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <div class="nav-brand">
+        <div class="nav-logo">ALTIUM <span>BUSINESS</span> SERVICE</div>
+        <div class="nav-tagline">Soluciones Empresariales B2B · México</div>
+      </div>
+      <nav class="nav-links">
+        <a class="nav-btn outline" href="#servicios">Servicios</a>
+        <a class="nav-btn outline" href="#contacto">Contacto</a>
+        <a class="nav-btn wa" href="https://wa.me/528771190784" target="_blank" rel="noopener">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.115.553 4.099 1.522 5.828L0 24l6.335-1.495A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.882a9.88 9.88 0 01-5.031-1.378l-.36-.214-3.742.883.945-3.641-.235-.374A9.861 9.861 0 012.118 12C2.118 6.533 6.533 2.118 12 2.118S21.882 6.533 21.882 12 17.467 21.882 12 21.882z"/></svg>
+          WhatsApp
+        </a>
+        <a class="nav-btn li" href="https://www.linkedin.com/in/gustavo-marroquin-ab3015209/" target="_blank" rel="noopener">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="white"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4V9h4v1.765A4.5 4.5 0 0116 8zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-badge">
+        <span class="dot"></span>
+        Gestor Independiente B2B · Apodaca, Nuevo León
+      </div>
+      <h1>
+        Servicios empresariales<br>
+        <span class="green">que hacen crecer</span><br>
+        <span class="muted">tu operación</span>
+      </h1>
+      <p class="hero-sub">
+        Seguridad privada, logística internacional, catering industrial, eventos corporativos e importación y exportación. Todo coordinado por Gustavo Marroquín — un solo punto de contacto para tu empresa.
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="#contacto">
+          Solicitar propuesta
+        </a>
+        <a class="btn wa" href="https://wa.me/528771190784" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.115.553 4.099 1.522 5.828L0 24l6.335-1.495A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.882a9.88 9.88 0 01-5.031-1.378l-.36-.214-3.742.883.945-3.641-.235-.374A9.861 9.861 0 012.118 12C2.118 6.533 6.533 2.118 12 2.118S21.882 6.533 21.882 12 17.467 21.882 12 21.882z"/></svg>
+          +52 877 119 0784
+        </a>
+        <a class="btn li" href="https://www.linkedin.com/in/gustavo-marroquin-ab3015209/" target="_blank" rel="noopener">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="white"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4V9h4v1.765A4.5 4.5 0 0116 8zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          Ver perfil
+        </a>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="stat-n">8+</div><div class="stat-l">Líneas de servicio</div></div>
+        <div class="stat"><div class="stat-n">B2B</div><div class="stat-l">Enfoque corporativo</div></div>
+        <div class="stat"><div class="stat-n">MX</div><div class="stat-l">&amp; Internacional</div></div>
+        <div class="stat"><div class="stat-n">360°</div><div class="stat-l">Gestión integral</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="servicios">
+    <div class="page">
+      <div class="sec-label">Portafolio</div>
+      <div class="sec-title">Nuestros servicios</div>
+      <div class="sec-sub">Haz clic en cada servicio para conocer más detalles</div>
+      <div class="services-grid">
+        <div class="svc-card" onclick="toggleCard(this)">
+          <div class="svc-icon">🤝</div>
+          <div class="svc-name">Gestor Independiente B2B</div>
+          <div class="svc-desc">Intermediación estratégica, negociación de contratos y desarrollo de alianzas comerciales entre empresas de distintos sectores industriales y de servicios.</div>
+          <div class="svc-tag">Core Service</div>
+        </div>
+        <div class="svc-card" onclick="toggleCard(this)">
+          <div class="svc-icon">🛡️</div>
+          <div class="svc-name">Seguridad Privada</div>
+          <div class="svc-desc">Protección corporativa, vigilancia de instalaciones, custodia de valores y seguridad especializada para eventos empresariales y parques industriales.</div>
+          <div class="svc-tag">Alta demanda</div>
+        </div>
+        <div class="svc-card" onclick="toggleCard(this)">
+          <div class="svc-icon">🍽️</div>
+          <div class="svc-name">Comedores Industriales</div>
+          <div class="svc-desc">Operación y administración completa de comedores para plantas industriales, maquiladoras y corporativos. Menús balanceados, higiene certificada y gestión total del área.</div>
+          <div class="svc-tag">Contrato mensual</div>
+        </div>
+        <div class="svc-card" onclick="toggleCard(this)">
+          <div class="svc-icon">🥂</div>
+          <div class="svc-name">Catering Empresarial</div>
+          <div class="svc-desc">Banquetes y catering para reuniones directivas, lanzamientos de productos, convenciones y celebraciones corporativas de cualquier escala y presupuesto.</div>
+          <div class="svc-tag">Flexible</div>
+        </div>
+        <div class="svc-card" onclick="toggleCard(this)">
+          <div class="svc-icon">🎪</div>
+          <div class="svc-name">Producción de Eventos</div>
+          <div class="svc-desc">Organización integral: conferencias, congresos, ferias comerciales, team buildings, activaciones de marca y eventos de reconocimiento corporativo.</div>
+          <div class="svc-tag">Llave en mano</div>
+        </div>
+        <div class="svc-card" onclick="toggleCard(this)">
+          <div class="svc-icon">🌐</div>
+          <div class="svc-name">Importación &amp; Exportación</div>
+          <div class="svc-desc">Gestión aduanal completa, clasificación arancelaria, trámites IMMEX y PROSEC, permisos y coordinación con agentes aduanales certificados ante el SAT.</div>
+          <div class="svc-tag">IMMEX · PROSEC</div>
+        </div>
+        <div class="svc-card" onclick="toggleCard(this)">
+          <div class="svc-icon">🚚</div>
+          <div class="svc-name">Logística Integral</div>
+          <div class="svc-desc">Gestión de cadena de suministro, transporte multimodal (terrestre, aéreo, marítimo), almacenamiento y distribución de última milla a nivel nacional e internacional.</div>
+          <div class="svc-tag">Multimodal</div>
+        </div>
+        <div class="svc-card" onclick="toggleCard(this)">
+          <div class="svc-icon">📋</div>
+          <div class="svc-name">Consultoría Operativa</div>
+          <div class="svc-desc">Diagnóstico empresarial, optimización de procesos, elaboración de propuestas competitivas y acompañamiento en licitaciones públicas y privadas.</div>
+          <div class="svc-tag">A la medida</div>
+        </div>
+      </div>
+      <div class="pills">
+        <span class="pill">Apodaca · Monterrey · Nuevo León</span>
+        <span class="pill">Proyectos nacionales e internacionales</span>
+        <span class="pill">Parques industriales</span>
+        <span class="pill">Maquiladoras</span>
+        <span class="pill">Empresas medianas y grandes</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section class="section">
+    <div class="page">
+      <div class="sec-label">Propuesta de valor</div>
+      <div class="sec-title">¿Por qué ALTIUM?</div>
+      <div class="sec-sub" style="margin-bottom:2rem">Ventajas reales para la operación de tu empresa</div>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-t">Un solo interlocutor</div>
+          <div class="why-d">Centraliza todos tus servicios con un gestor dedicado. Menos tiempo coordinando proveedores, más resultados operativos para tu empresa.</div>
+        </div>
+        <div class="why-card">
+          <div class="why-t">Red de proveedores verificados</div>
+          <div class="why-d">Acceso a proveedores especializados en cada área, con respaldo de calidad, puntualidad y cumplimiento garantizado en cada entrega.</div>
+        </div>
+        <div class="why-card">
+          <div class="why-t">Propuestas personalizadas</div>
+          <div class="why-d">Sin paquetes genéricos. Analizamos tu operación real y diseñamos una solución ajustada exactamente a tu presupuesto y necesidades.</div>
+        </div>
+        <div class="why-card">
+          <div class="why-t">Cumplimiento normativo</div>
+          <div class="why-d">Operamos bajo regulaciones STPS, SAT, IMSS y estándares internacionales de comercio exterior, logística y seguridad privada.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section">
+    <div class="page">
+      <div class="sec-label">Metodología</div>
+      <div class="sec-title">Cómo trabajamos</div>
+      <div class="sec-sub">Proceso claro, sin sorpresas, orientado a resultados</div>
+      <div class="process">
+        <div class="step">
+          <div class="step-n">01</div>
+          <div class="step-t">Diagnóstico</div>
+          <div class="step-d">Reunión inicial para entender tus necesidades, volumen operativo y objetivos de negocio específicos.</div>
+        </div>
+        <div class="step">
+          <div class="step-n">02</div>
+          <div class="step-t">Propuesta</div>
+          <div class="step-d">Propuesta económica detallada con alcances, entregables, tiempos y condiciones claras y negociables.</div>
+        </div>
+        <div class="step">
+          <div class="step-n">03</div>
+          <div class="step-t">Activación</div>
+          <div class="step-d">Onboarding ágil, asignación de gestor dedicado e inicio de operaciones en los plazos acordados.</div>
+        </div>
+        <div class="step">
+          <div class="step-n">04</div>
+          <div class="step-t">Seguimiento</div>
+          <div class="step-d">Reportes periódicos, KPIs de servicio y comunicación directa en todo momento durante la relación comercial.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact-section" id="contacto">
+    <div class="page">
+      <div class="sec-label">Contacto</div>
+      <div class="sec-title">Hablemos de tu proyecto</div>
+      <div class="sec-sub">Cuéntanos qué necesita tu empresa — respuesta en menos de 24 horas</div>
+      <div class="form-card">
+        <div class="form-grid">
+          <div class="form-group">
+            <label>Nombre completo</label>
+            <input type="text" placeholder="Tu nombre completo" name="nombre">
+          </div>
+          <div class="form-group">
+            <label>Empresa</label>
+            <input type="text" placeholder="Nombre de tu empresa" name="empresa">
+          </div>
+          <div class="form-group">
+            <label>Correo electrónico</label>
+            <input type="email" placeholder="correo@empresa.com" name="email">
+          </div>
+          <div class="form-group">
+            <label>Teléfono / WhatsApp</label>
+            <input type="tel" placeholder="+52 81 0000 0000" name="telefono">
+          </div>
+          <div class="form-group">
+            <label>Servicio de interés</label>
+            <select name="servicio">
+              <option value="">Selecciona un servicio</option>
+              <option>Gestor Independiente B2B</option>
+              <option>Seguridad Privada</option>
+              <option>Comedor Industrial</option>
+              <option>Catering Empresarial</option>
+              <option>Producción de Eventos</option>
+              <option>Importación &amp; Exportación</option>
+              <option>Logística Integral</option>
+              <option>Consultoría Operativa</option>
+              <option>Varios servicios</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Tamaño de empresa</label>
+            <select name="tamano">
+              <option value="">Selecciona</option>
+              <option>10–50 empleados</option>
+              <option>51–200 empleados</option>
+              <option>201–500 empleados</option>
+              <option>Más de 500 empleados</option>
+            </select>
+          </div>
+          <div class="form-group form-full">
+            <label>¿Qué necesitas?</label>
+            <textarea placeholder="Describe brevemente tu proyecto o necesidad empresarial..." name="mensaje"></textarea>
+          </div>
+        </div>
+        <button class="btn-submit" onclick="enviarFormulario()">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          Enviar solicitud a ALTIUM
+        </button>
+      </div>
+      <div class="contact-bar">
+        <div class="c-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D9E75" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Apodaca, Nuevo León, México
+        </div>
+        <a class="c-item" href="https://wa.me/528771190784" target="_blank" rel="noopener">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.115.553 4.099 1.522 5.828L0 24l6.335-1.495A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.882a9.88 9.88 0 01-5.031-1.378l-.36-.214-3.742.883.945-3.641-.235-.374A9.861 9.861 0 012.118 12C2.118 6.533 6.533 2.118 12 2.118S21.882 6.533 21.882 12 17.467 21.882 12 21.882z"/></svg>
+          +52 877 119 0784
+        </a>
+        <a class="c-item" href="https://www.linkedin.com/in/gustavo-marroquin-ab3015209/" target="_blank" rel="noopener">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#0A66C2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4V9h4v1.765A4.5 4.5 0 0116 8zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          Gustavo Marroquín · LinkedIn
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      © 2026 <strong>ALTIUM BUSINESS SERVICE</strong>
+      <span class="footer-divider">·</span>
+      Gustavo Marroquín
+      <span class="footer-divider">·</span>
+      <a href="https://www.linkedin.com/in/gustavo-marroquin-ab3015209/" target="_blank">LinkedIn</a>
+      <span class="footer-divider">·</span>
+      <a href="https://wa.me/528771190784" target="_blank">WhatsApp</a>
+      <span class="footer-divider">·</span>
+      Apodaca, Nuevo León, México
+    </p>
+    <p style="margin-top:6px;font-size:0.78rem;opacity:0.6">Servicios empresariales B2B · Seguridad · Logística · Catering · Eventos · Comercio Exterior</p>
+  </footer>
+
+  <script>
+    function toggleCard(el) {
+      document.querySelectorAll('.svc-card').forEach(function(c) {
+        if (c !== el) c.classList.remove('active');
+      });
+      el.classList.toggle('active');
+    }
+
+    function enviarFormulario() {
+      var nombre   = document.querySelector('[name="nombre"]').value.trim();
+      var empresa  = document.querySelector('[name="empresa"]').value.trim();
+      var email    = document.querySelector('[name="email"]').value.trim();
+      var telefono = document.querySelector('[name="telefono"]').value.trim();
+      var servicio = document.querySelector('[name="servicio"]').value;
+      var mensaje  = document.querySelector('[name="mensaje"]').value.trim();
+
+      if (!nombre || !email || !servicio) {
+        alert('Por favor completa los campos: Nombre, Correo y Servicio de interés.');
+        return;
+      }
+
+      var waMsg = encodeURIComponent(
+        '¡Hola Gustavo! Estoy interesado en los servicios de ALTIUM BUSINESS SERVICE.\n\n' +
+        '👤 Nombre: ' + nombre + '\n' +
+        '🏢 Empresa: ' + (empresa || 'N/A') + '\n' +
+        '📧 Correo: ' + email + '\n' +
+        '📱 Teléfono: ' + (telefono || 'N/A') + '\n' +
+        '🔧 Servicio: ' + servicio + '\n' +
+        '📝 Mensaje: ' + (mensaje || 'Sin mensaje adicional')
+      );
+
+      window.open('https://wa.me/528771190784?text=' + waMsg, '_blank');
+    }
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+      a.addEventListener('click', function(e) {
+        var target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
